@@ -37,5 +37,5 @@
 
 ### Commit 규칙
 - Gitmoji + 기본적인 커밋 규칙
-
+- https://www.conventionalcommits.org/ko/v1.0.0/
 
