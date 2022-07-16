@@ -8,9 +8,9 @@
 
 - 참고: https://github.com/gomjellie/realworld
 
-## 코드 협업: VSC - liveshare 
+### 코드 협업: VSC - liveshare 
 
-## 페어 프로그래밍 Ground Rule
+### 페어 프로그래밍 Ground Rule
 - 효율성 보다 가장 느린 사람한테 맞춰서 같이 개발하자.
 - 코드 작성중 남은 사람이 해야할 일 정하기
     - 코드 작성하는 위치 에서 벗어나지 않는게 좋을 것 같고 
@@ -28,7 +28,7 @@
 
 - 최대한 실제 협업 같이 프로젝트를 진행 하도록 하고
 
-## [AM]매일 9:00 ~ 12:00
+### [AM]매일 9:00 ~ 12:00
 
 ### PR 어떻게 날릴건지?
 - 기능단위로 PR 날리기
@@ -38,4 +38,7 @@
 ### Commit 규칙
 - Gitmoji + 기본적인 커밋 규칙
 - https://www.conventionalcommits.org/ko/v1.0.0/
+
+### Branch 전략
+- Git flow
 
