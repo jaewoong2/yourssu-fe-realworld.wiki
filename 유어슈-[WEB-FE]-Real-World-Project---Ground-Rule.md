@@ -60,3 +60,13 @@
 
 6. 다른 팀원들은 merge된 작업물을 pull하고 다시 각자 맡은 작업을 이어나간다.
 
+
+### Tech Stack
+
+1. [언어] Typescript
+2. [메인 라이브러리] React
+    - 함수형 컴포넌트
+3. [전역 상태 관리] Recoil
+4. [통신] React-Query
+
+
