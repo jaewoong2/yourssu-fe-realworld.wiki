@@ -35,12 +35,19 @@
 - PR Template 사용
 - 곰젤리님 무적껀 걸기
 
+### Package, Lint
+- Yarn ( NPM )
+- ESlint ( Airbnb )
+   - 페어 하면서 수정하기
+
+
 ### Commit 규칙
 - Gitmoji + 기본적인 커밋 규칙
 - https://www.conventionalcommits.org/ko/v1.0.0/
 
 ### Branch 전략
 - Git flow
+
 1. Issue를 생성한다. // 작업의 단위, 번호 부여
 
 2. Issue의 Feature Branch를 생성한다. // ex - feature/#이슈번호
