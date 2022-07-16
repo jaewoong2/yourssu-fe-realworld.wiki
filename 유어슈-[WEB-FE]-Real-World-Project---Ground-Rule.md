@@ -41,4 +41,15 @@
 
 ### Branch 전략
 - Git flow
+1. Issue를 생성한다. // 작업의 단위, 번호 부여
+
+2. Issue의 Feature Branch를 생성한다. // ex - feature/#이슈번호
+
+3. ~작업~ // Add - Commit - Push - Pull Request 의 과정
+
+4. Pull Request가 작성되면 작성자 이외의 다른 팀원이 Code Review를 한다.
+
+5. Code Review가 완료되고, 2명이 Approve 하면 Pull Request 작성자가 develop Branch로 merge 한다. // Conflicts 방지
+
+6. 다른 팀원들은 merge된 작업물을 pull하고 다시 각자 맡은 작업을 이어나간다.
 
