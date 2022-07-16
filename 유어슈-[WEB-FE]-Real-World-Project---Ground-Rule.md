@@ -1,0 +1,41 @@
+# 유어슈 [WEB FE] Real World Project
+
+|<img src="https://avatars.githubusercontent.com/u/63512217?v=4" width=200>|<img src="https://avatars.githubusercontent.com/u/78731710?v=4" width=200>|<img src="https://avatars.githubusercontent.com/u/55754148?v=4" width=200>|
+|:--:|:--:|:--:|
+|**Lime**|**Stella**|**Twince**|
+|[@jaewoong2](https://github.com/jaewoong2)|[@intersoom](https://github.com/intersoom)|[@Twince](https://github.com/Twince)|
+
+
+- 참고: https://github.com/gomjellie/realworld
+
+## 코드 협업: VSC - liveshare 
+
+## 페어 프로그래밍 Ground Rule
+- 효율성 보다 가장 느린 사람한테 맞춰서 같이 개발하자.
+- 코드 작성중 남은 사람이 해야할 일 정하기
+    - 코드 작성하는 위치 에서 벗어나지 않는게 좋을 것 같고 
+    - 코드 작성 과 코드 피드백 시간을 분리하자
+    - 코드 작성 할 때 도움 요청은 바로 피드백
+- 5분 간격
+- **딴 짓 하지 않기**
+- 유동적 으로 함께 하기 
+    - 유동적으로 시간 맞추고
+    - 편하게 ~ easy ~
+
+- Lime: 협업 경험 / 규칙적 으로 하는 걸 얻어가고 싶어요 
+- Stella: TypeScript + React 경험 (+ Recoil) / 협업 경험 / `각 잡힌` 경험
+- Twince: 협업 경험 / TypeScript + React 경험 (+ Recoil)
+
+- 최대한 실제 협업 같이 프로젝트를 진행 하도록 하고
+
+## [AM]매일 9:00 ~ 12:00
+
+### PR 어떻게 날릴건지?
+- 기능단위로 PR 날리기
+- PR Template 사용
+- 곰젤리님 무적껀 걸기
+
+### Commit 규칙
+- Gitmoji + 기본적인 커밋 규칙
+
+
