@@ -62,7 +62,7 @@
 
 
 ### Tech Stack
-
+0. [번들] Vite
 1. [언어] Typescript
 2. [메인 라이브러리] React
     - 함수형 컴포넌트
