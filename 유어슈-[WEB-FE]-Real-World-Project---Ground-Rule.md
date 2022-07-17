@@ -70,7 +70,7 @@
 1. [언어] Typescript
 2. [메인 라이브러리] React
     - 함수형 컴포넌트
-3. [전역 상태 관리] Recoil
+3. [전역 상태 관리] Recoil 
 4. [통신] React-Query
 
 
