@@ -39,6 +39,8 @@
 - Yarn ( NPM )
 - ESlint ( Airbnb )
    - 페어 하면서 수정하기
+- Pritter
+- 참고 - https://vicvijayakumar.com/blog/eslint-airbnb-style-guide-prettier
 
 
 ### Commit 규칙
@@ -62,7 +64,7 @@
 
 
 ### Tech Stack
-0. [번들] Vite
+0. [번들] Vite  / 참고 - https://wonillism.tistory.com/271
 1. [언어] Typescript
 2. [메인 라이브러리] React
     - 함수형 컴포넌트
