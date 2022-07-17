@@ -44,12 +44,14 @@
 
 
 ### Commit 규칙
-- Gitmoji + 기본적인 커밋 규칙
+- Gitmoji + 기본적인 커밋 규칙 / 참고 - https://woodcock.tistory.com/13
 - https://www.conventionalcommits.org/ko/v1.0.0/
 
 ### Branch 전략
 - Git flow
 
+
+### 
 1. Issue를 생성한다. // 작업의 단위, 번호 부여
 
 2. Issue의 Feature Branch를 생성한다. // ex - feature/#이슈번호
