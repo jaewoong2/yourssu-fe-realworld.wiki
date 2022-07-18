@@ -13,12 +13,17 @@
 
 - 참고
     
-    ![Untitled](notion://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F939ab6c6-3189-4aeb-898d-7aae47bc49c8%2FUntitled.png?table=block&id=9fc0f03d-12c5-4a9b-9157-a48f8db9f900&spaceId=c1513260-ac2a-4ccf-998a-857594a91af9&width=2000&userId=62bd0815-8a7f-4a27-a2f1-4b1b41e9b7b8&cache=v2)
     
-    ![Untitled](notion://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F314b4d20-6e01-4f3e-b996-cd912272d11f%2FUntitled.png?table=block&id=9ff7f528-4792-4eee-aa8b-13adbbbc9055&spaceId=c1513260-ac2a-4ccf-998a-857594a91af9&width=2000&userId=62bd0815-8a7f-4a27-a2f1-4b1b41e9b7b8&cache=v2)
+    ![image](https://user-images.githubusercontent.com/63512217/179635993-be397e6e-f5c8-48b9-a4e6-607fd843d0e5.png)
     
-    ![Untitled](notion://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Faead93f0-8c0c-4e43-9700-bf12165cce15%2FUntitled.png?table=block&id=cf13250c-9021-44a1-b485-46ae4e8174e4&spaceId=c1513260-ac2a-4ccf-998a-857594a91af9&width=2000&userId=62bd0815-8a7f-4a27-a2f1-4b1b41e9b7b8&cache=v2)
+
     
+    ![image](https://user-images.githubusercontent.com/63512217/179635962-626e1213-4556-458a-b16c-3f11092e11ca.png)
+
+    
+    
+    ![image](https://user-images.githubusercontent.com/63512217/179635933-e49a6787-9453-47d4-8a86-dfa2c9b3817b.png)
+
 
 1. feature 단위로
 2. components 
