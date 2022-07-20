@@ -10,6 +10,17 @@
 
 ### 코드 협업: VSC - liveshare 
 
+### GitHub
+1. 하루 단위 Issue 생성
+   - [#이슈번호] [Task/Epic/Story] 할 일
+2. Issue에 해당하는 branch 생성
+3. 작업
+4. Pull Request 작성하기
+   - [#이슈번호] 한 일
+5. 리뷰
+6. Pull Request Merged
+7. Issue Close
+
 ### 페어 프로그래밍 Ground Rule
 - 효율성 보다 가장 느린 사람한테 맞춰서 같이 개발하자.
 - 코드 작성중 남은 사람이 해야할 일 정하기
