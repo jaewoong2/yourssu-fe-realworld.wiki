@@ -88,3 +88,17 @@
 
 
 ### 정할 때 왜 정했는지 문서화 / ISSUE 등록 
+
+
+
+---
+
+참고 문서 링크
+
+Typescript: 
+- [[typescript handbook korean](https://typescript-kr.github.io/)](https://typescript-kr.github.io/)
+- https://react.vlpt.us/using-typescript/01-practice.html
+- https://react-etc.vlpt.us/06.typescript-basic.html
+
+
+React-Router: https://velog.io/@velopert/react-router-v6-tutorial
